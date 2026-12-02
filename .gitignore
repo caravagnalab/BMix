@@ -4,3 +4,6 @@
 .Ruserdata
 inst/doc
 docs
+/_site/
+/.ci-library/
+/_ci-check/

@@ -1,4 +1,51 @@
 url: https://caravagnalab.github.io/BMix/
 template:
   bootstrap: 5
+destination: docs
+footer:
+  structure:
+    left:
+    - lab_credit
+    right:
+    - built_with
+  components:
+    lab_credit: Developed by [Cancer Data Science Laboratory](https://www.caravagnalab.org/).
+home:
+  sidebar:
+    structure:
+    - lab_support
+    - links
+    - license
+    - citation
+    - authors
+    - lab_status
+    components:
+      lab_support:
+        title: Help & Support
+        text: '[![Help & Support](https://img.shields.io/badge/Help_%26_Support-Issues-155a76)](https://github.com/caravagnalab/BMix/issues)'
+      lab_status:
+        title: Development status
+        text: '[![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 
+
+          [![Package CI · pkgdown and R CMD check](https://github.com/caravagnalab/BMix/actions/workflows/package-ci.yaml/badge.svg)](https://github.com/caravagnalab/BMix/actions/workflows/package-ci.yaml)'
+navbar:
+  structure:
+    left:
+    - intro
+    - reference
+    - articles
+    - news
+  components:
+    intro:
+      text: Get Started
+      href: articles/Bmix.html
+    news:
+      text: Changelog
+      href: news/index.html
+authors:
+  sidebar:
+    roles:
+    - aut
+    - cre
+    - ctb

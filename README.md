@@ -3,10 +3,8 @@
 
 <!-- badges: start -->
 
-[![R-CMD-check](https://github.com/caravagnalab/BMix/workflows/R-CMD-check/badge.svg)](https://github.com/caravagnalab/BMix/actions)
-[![pkgdown](https://github.com/caravagnalab/BMix/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/caravagnalab/BMix/actions/workflows/pkgdown.yaml)
-[![Lifecycle:
-maturing](https://img.shields.io/badge/lifecycle-stable-green.svg)](https://www.tidyverse.org/lifecycle/#stable)
+[![Package CI · pkgdown and R CMD check](https://github.com/caravagnalab/BMix/actions/workflows/package-ci.yaml/badge.svg)](https://github.com/caravagnalab/BMix/actions/workflows/package-ci.yaml)
+[![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 <!-- badges: end -->
 
 `BMix` provides univariate Binomial and Beta-Binomial mixture models.
@@ -32,7 +30,8 @@ If you use `BMix`, please cite:
 
 #### Help and support
 
-[![](https://img.shields.io/badge/GitHub%20Pages-https://caravagnalab.github.io/BMix/-yellow.svg)](https://caravagnalab.github.io/BMix)
+[![Help & Support](https://img.shields.io/badge/Help_%26_Support-Issues-155a76)](https://github.com/caravagnalab/BMix/issues)
+[Documentation](https://caravagnalab.github.io/BMix/)
 
 ------------------------------------------------------------------------
 
@@ -50,7 +49,7 @@ devtools::install_github("caravagnalab/BMix")
 
 #### Copyright and contacts
 
-Giulio Caravagna. Cancer Data Science (CDS) Laboratory.
+Developed by the Cancer Data Science Laboratory.
 
 [![](https://img.shields.io/badge/CDS%20Lab%20Github-caravagnalab-seagreen.svg)](https://github.com/caravagnalab)
 [![](https://img.shields.io/badge/CDS%20Lab%20webpage-https://www.caravagnalab.org/-red.svg)](https://www.caravagnalab.org/)
